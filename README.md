@@ -39,11 +39,11 @@
 <tr>
 <td>7</td>
 <td>2026</td>
-<td>Частотные списки и n-граммы, Unicode</td>
+<td><a href="https://github.com/AnnSenina/Python_CL_2026_27/blob/main/notebooks/unicode_python.ipynb">Unicode</a>, <a href="https://github.com/AnnSenina/Python_CL_2026_27/blob/main/notebooks/python_8_pandas.ipynb">pandas, работа с датасетами</a></td>
 <tr>
 <td>8</td>
 <td>2026</td>
-<td>pandas, работа с датасетами</td>
+<td>Частотные списки и n-граммы</td>
 <tr>
 <td>9</td>
 <td>2026</td>
