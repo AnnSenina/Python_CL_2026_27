@@ -47,7 +47,7 @@
 <tr>
 <td>9</td>
 <td>2026</td>
-<td>pymorphy, mystem и др</td>
+<td><a href="https://github.com/AnnSenina/Python_CL_2026_27/blob/main/notebooks/Python_9_pymorphy%2C_mystem.ipynb">pymorphy, mystem и др</a></td>
 <tr>
 <td>10</td>
 <td>2026</td>
