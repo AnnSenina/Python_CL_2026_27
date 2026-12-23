@@ -51,11 +51,11 @@
 <tr>
 <td>10</td>
 <td>2026</td>
-<td>Анализ данных и визуализация</td>
+<td>Собираем корпус: <a href="https://github.com/AnnSenina/Python_CL_2026_27/blob/main/notebooks/Python_10_1_API.ipynb">API</a>, <a href="https://github.com/AnnSenina/Python_CL_2026_27/blob/main/notebooks/Python_10_2_beautifulsoup.ipynb">простой парсинг</a>, <a href="https://github.com/AnnSenina/Python_CL_2026_27/blob/main/notebooks/Python_10_3_Selenium.ipynb">selenium</a></td>
 <tr>
 <td>11</td>
 <td>2026</td>
-<td>собираем корпус: парсеры,краулеры,скрейперы</td>
+<td>Анализ данных и визуализация</td>
 <tr>
 <td>12</td>
 <td>2026</td>
