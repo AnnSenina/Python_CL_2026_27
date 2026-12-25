@@ -55,7 +55,7 @@
 <tr>
 <td>11</td>
 <td>2026</td>
-<td>Анализ данных и визуализация</td>
+<td><a href="https://github.com/AnnSenina/Python_CL_2026_27/blob/main/notebooks/Python_11_visualization.ipynb">Анализ данных и визуализация</a></td>
 <tr>
 <td>12</td>
 <td>2026</td>
